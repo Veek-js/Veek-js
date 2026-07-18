@@ -1,150 +1,212 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0c0c0c,50:2d1b69,100:0c0c0c&height=200&section=header&text=veekshith&fontSize=80&fontColor=ffffff&fontAlignY=35&desc=Minecraft%20Plugin%20Dev%20%7C%20Discord%20Bot%20Builder%20%7C%20Full%20Stack&descSize=16&descAlignY=55&animation=twinkling&rippleEffect=true" width="100%"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:0c0c0c,50:5B21B6,100:0c0c0c&text=Veekshith&fontColor=FFFFFF&fontSize=75&animation=twinkling"/>
 
-![Available](https://img.shields.io/badge/-Available%20for%20Work-4ade80?style=flat-square&labelColor=0c0c0c&logo=opensuseleap&logoColor=4ade80&link=https://discord.com/users/1322117319060619307)
-[![Discord](https://img.shields.io/badge/Discord-7289DA?style=flat-square&logo=discord&logoColor=white&labelColor=0c0c0c)](https://discord.com/users/1322117319060619307)
-[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white&labelColor=0c0c0c&link=mailto:veekshith177@gmail.com)](mailto:veekshith177@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white&labelColor=0c0c0c&link=https://github.com/veekshith177-bot)](https://github.com/veekshith177-bot)
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3500&pause=1200&color=A78BFA&center=true&vCenter=true&width=800&lines=Minecraft+Plugin+Developer;Discord+Bot+Developer;Full+Stack+Developer;Building+Gaming+Communities;Java+%7C+TypeScript+%7C+React+%7C+Node.js"/>
+
+<p>
+<img src="https://komarev.com/ghpvc/?username=veekshith177-bot&style=for-the-badge&color=7C3AED"/>
+<img src="https://img.shields.io/github/followers/veekshith177-bot?style=for-the-badge&color=7C3AED&labelColor=111111"/>
+<img src="https://img.shields.io/github/stars/veekshith177-bot?style=for-the-badge&color=7C3AED&labelColor=111111"/>
+</p>
+
+<p>
+<a href="https://discord.com/users/1322117319060619307">
+<img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white"/>
+</a>
+
+<a href="mailto:veekshith177@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://github.com/veekshith177-bot">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+</p>
 
 </div>
 
 ---
 
-### about me
+# <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" width="28"/> About Me
 
-I build **Minecraft plugins**, **Discord bots**, and **web apps** for gaming communities. Been at it for 3+ years — from small utility mods to full SMP backends that run real servers with real players.
+I'm a developer focused on building tools and systems for Minecraft communities.
 
-Lead dev at **Apex SMP**, Discord dev at **Papaya SMP**, and I run **ShapeSMP** where I handle everything from management to custom plugins. Every project ships with readable code and docs that make sense.
+- 🧩 Developing custom **PaperMC / Spigot plugins**
+- 🤖 Building **Discord bots** with Discord.js
+- 🌐 Creating modern **React / Astro** web apps
+- 🗄️ Working with **SQLite, PostgreSQL & MySQL**
+- 🐧 Managing Linux servers and VPS deployments
+- ⚡ Building complete SMP backends from gameplay to automation
+
+---
+
+# <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Fire.png" width="28"/> Current Focus
+
+```text
+⚡ Vanilla-Core
+🏰 Shape SMP Backend
+🤖 Blaze SMP Manager
+🎮 Minecraft Web Tools
+🚀 Full Stack Development
+```
+
+---
+
+# <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Laptop.png" width="28"/> Tech Stack
+
+### Languages
+
+![Java](https://img.shields.io/badge/Java_21-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![NodeJS](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+
+### Frontend
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react)
+![NextJS](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs)
+![Astro](https://img.shields.io/badge/Astro-111111?style=for-the-badge&logo=astro)
+![TailwindCSS](https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss)
+
+### Backend
+
+![Discord.js](https://img.shields.io/badge/Discord.js-5865F2?style=for-the-badge&logo=discord)
+![Express](https://img.shields.io/badge/Express-111111?style=for-the-badge&logo=express)
+![PaperMC](https://img.shields.io/badge/PaperMC-FFFFFF?style=for-the-badge&logo=minecraft&logoColor=black)
+![Spigot](https://img.shields.io/badge/Spigot-FF9900?style=for-the-badge)
+
+### Database
+
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql)
+![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql)
+
+### Tools
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git)
+![Gradle](https://img.shields.io/badge/Gradle-02303A?style=for-the-badge&logo=gradle)
+
+---
+
+# <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Symbols/Bar%20Chart.png" width="28"/> GitHub Analytics
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=veekshith177-bot&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=veekshith177-bot&layout=compact&theme=tokyonight&hide_border=true"/>
+
+<img src="https://streak-stats.demolab.com?user=veekshith177-bot&theme=tokyonight&hide_border=true"/>
+
+</div>
+
+---
+
+# <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Trophy/Trophy.png" width="28"/> GitHub Trophies
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=veekshith177-bot&theme=tokyonight&no-frame=true&column=7"/>
+
+</div>
+
+---
+
+# <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Clipboard.png" width="28"/> Experience
+
+| Role | Community | Description |
+|------|-----------|-------------|
+| 🔷 Lead Developer | Apex SMP | Building and maintaining the SMP backend |
+| 💜 Discord Developer | Papaya SMP | Ticket systems, moderation & automation |
+| 🟢 Developer & Manager | Shape SMP | Server management and custom plugins |
+| 🟠 Admin / Developer | Vanilla SMP | Plugin development and backend systems |
+| 🟡 Developer | Allay / Blossom SMP | Discord bots and utility systems |
+
+---
+
+# <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Package.png" width="28"/> Featured Projects
+
+| Project | Description |
+|----------|-------------|
+| ⚡ **Vanilla-Core** | Complete PaperMC core plugin |
+| 🤖 **Blaze SMP Manager** | Discord management bot |
+| 🏗️ **Apex Building Bot** | Build request automation |
+| 🎨 **Minecraft Skin Gallery** | Interactive skin viewer |
+| 🎫 **Papaya Ticket Bot** | Support & ticket management |
+
+---
+
+# <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Desktop%20Computer.png" width="28"/> Development Environment
+
+```yaml
+OS: Windows 11
+
+IDE:
+  - IntelliJ IDEA
+  - Visual Studio Code
+
+Languages:
+  - Java 21
+  - TypeScript
+  - JavaScript
+  - Python
+
+Backend:
+  - Node.js
+  - Express
+  - Discord.js
+
+Minecraft:
+  - PaperMC
+  - Spigot
+  - Fabric
+
+Database:
+  - SQLite
+  - PostgreSQL
+  - MySQL
+```
+
+---
+
+# <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Globe%20Showing%20Europe-Africa.png" width="28"/> Connect With Me
+
+<div align="center">
+
+<a href="https://discord.com/users/1322117319060619307">
+<img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white"/>
+</a>
+
+<a href="mailto:veekshith177@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://github.com/veekshith177-bot">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</div>
+
+---
+
+# <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Snake.png" width="28"/> Contribution Snake
+
+> Create `.github/workflows/snake.yml` using Platane's GitHub Action, then uncomment the section below.
+
+```md
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/veekshith177-bot/veekshith177-bot/output/github-contribution-grid-snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/veekshith177-bot/veekshith177-bot/output/github-contribution-grid-snake.svg">
+</picture>
+```
 
 ---
 
 <div align="center">
 
-### stats
-
-![Stats](https://github-readme-stats.vercel.app/api?username=veekshith177-bot&hide_title=true&hide_border=true&show_icons=true&theme=transparent&bg_color=0c0c0c&title_color=ffffff&text_color=ffffff&icon_color=a78bfa&border_color=ffffff14&count_private=true&include_all_commits=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=veekshith177-bot&hide_title=true&layout=compact&bg_color=0c0c0c&title_color=ffffff&text_color=ffffff&border_color=ffffff14&lang_colors=a78bfa)
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=140&color=0:0c0c0c,50:5B21B6,100:0c0c0c"/>
 
 </div>
-
----
-
-### tech stack
-
-<table>
-  <tr>
-    <td align="center" width="120">
-      <code>☕</code><br>
-      <b>Java 21</b><br>
-      <sub>Spigot / PaperMC</sub>
-    </td>
-    <td align="center" width="120">
-      <code>🟦</code><br>
-      <b>TypeScript</b><br>
-      <sub>Discord.js v14</sub>
-    </td>
-    <td align="center" width="120">
-      <code>🟢</code><br>
-      <b>Node.js</b><br>
-      <sub>REST APIs</sub>
-    </td>
-    <td align="center" width="120">
-      <code>🐍</code><br>
-      <b>Python</b><br>
-      <sub>Streamlit / Plotly</sub>
-    </td>
-    <td align="center" width="120">
-      <code>⚛️</code><br>
-      <b>React</b><br>
-      <sub>Next.js / Astro</sub>
-    </td>
-    <td align="center" width="120">
-      <code>🎨</code><br>
-      <b>Tailwind CSS</b><br>
-      <sub>Utility-first</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="120">
-      <code>🧱</code><br>
-      <b>Fabric</b><br>
-      <sub>Minecraft Mods</sub>
-    </td>
-    <td align="center" width="120">
-      <code>🗄️</code><br>
-      <b>SQLite</b><br>
-      <sub>better-sqlite3</sub>
-    </td>
-    <td align="center" width="120">
-      <code>🐘</code><br>
-      <b>MySQL</b><br>
-      <sub>mysql2</sub>
-    </td>
-    <td align="center" width="120">
-      <code>🐳</code><br>
-      <b>Docker</b><br>
-      <sub>CI/CD</sub>
-    </td>
-    <td align="center" width="120">
-      <code>🐧</code><br>
-      <b>Linux</b><br>
-      <sub>Server Admin</sub>
-    </td>
-    <td align="center" width="120">
-      <code>🔧</code><br>
-      <b>Gradle / Maven</b><br>
-      <sub>Build Tools</sub>
-    </td>
-  </tr>
-</table>
-
----
-
-### experience
-
-<table>
-  <tr>
-    <td width="100%">
-      <b>🔷 Lead Developer</b> @ <a href="https://discord.gg/MvwdNzwcxX"><b>Apex SMP</b></a> <br>
-      <sub>2025 — Present · Building & maintaining custom plugins that run the entire SMP</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="100%">
-      <b>💜 Discord Developer</b> @ <a href="https://discord.gg/8FDwDXbMmm"><b>Papaya SMP</b></a> <br>
-      <sub>2025 — Present · Built the ticket bot from the ground up for support & staff workflows</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="100%">
-      <b>🟢 Developer & Manager</b> @ <a href="https://discord.gg/gXbPPdSUEJ"><b>ShapeSMP</b></a> <br>
-      <sub>2025 — Present · End-to-end ownership — management, plugins, server backend</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="100%">
-      <b>🟠 Admin / Developer</b> @ <b>Vanilla SMP</b> <br>
-      <sub>2025 — Present · Custom plugins, server backend, admin tooling</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="100%">
-      <b>🟡 Developer</b> @ <b>Allay SMP / Blossom SMP</b> <br>
-      <sub>2025 — Present · Discord bots, moderation systems, ticket systems — where I started</sub>
-    </td>
-  </tr>
-</table>
-
----
-
-### projects
-
-| Project | Type | Stack | Status |
-|---------|------|-------|--------|
-| **[Vanilla-Core](https://github.com/veekshith177-bot/Vanilla-Core)** | SMP Plugin | `Java` `PaperMC` `SQLite` `Gradle` | 🟢 Released |
-| **[Apex Building Bot](https://github.com/veekshith177-bot/Apex-Building-Bot)** | Discord Bot | `TypeScript` `Node.js` `Discord.js` | 🟢 Released |
-| **[Minecraft Skin Gallery](https://github.com/veekshith177-bot/Minecraft-Skin-Gallery)** | Web App | `Astro` `Three.js` `skinview3d` | 🟢 [Live](https://minecraft-skin-gallery.netlify.app) |
-| **Papaya SMP Tickets** | Discord Bot | `JavaScript` `Discord.js` `MySQL` | 🟢 Released |
-| **Blaze SMP Manager** | Discord Bot | `JavaScript` `Discord.js` `SSH` | 🟢 Released |
