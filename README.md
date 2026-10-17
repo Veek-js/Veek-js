@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:080808,45:4C1D95,70:7C3AED,100:080808&text=VEEKSHITH&fontSize=76&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Building%20Minecraft%20%26%20Discord%20infrastructure&descAlignY=58&descSize=18&descColor=D8B4FE"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:080808,45:4C1D95,70:7C3AED,100:080808&text=VEEKSHITH&fontSize=76&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Minecraft%20%7C%20Discord%20%7C%20Full%20Stack&descAlignY=58&descSize=18&descColor=D8B4FE"/>
 
 <br>
 
@@ -9,7 +9,7 @@
 <br><br>
 
 <a href="https://veekshith.netlify.app/">
-<img src="https://img.shields.io/badge/🌐%20Portfolio-Veekshith.netlify.app-7C3AED?style=for-the-badge&labelColor=0B0B0F"/>
+<img src="https://img.shields.io/badge/🌐%20Portfolio-Visit%20Website-7C3AED?style=for-the-badge&labelColor=0B0B0F"/>
 </a>
 
 <a href="https://discord.com/users/1322117319060619307">
@@ -40,19 +40,19 @@
 
 <br>
 
-## 👋 About
+## 👋 About Me
 
 I'm **Veekshith**, a developer focused on building software for **Minecraft servers, Discord communities, and gaming infrastructure**.
 
-I enjoy taking an idea from:
+I enjoy taking ideas from:
 
-`idea → architecture → implementation → deployment → production`
+`Idea → Architecture → Development → Deployment → Production`
 
-My main work revolves around **PaperMC plugins, Discord bots, automation systems, backend services, and full-stack applications**.
+My main focus is **PaperMC plugins, Discord bots, automation systems, backend services, and full-stack applications**.
 
 I care about clean architecture, useful interfaces, reliable systems, and making complicated things feel simple.
 
-<br>
+---
 
 ## 🚀 What I Build
 
@@ -66,9 +66,9 @@ Custom server infrastructure and gameplay systems.
 
 - PaperMC plugins
 - SMP infrastructure
+- Custom gameplay mechanics
 - Server management
 - Automation
-- Custom gameplay mechanics
 - Performance-focused systems
 
 </td>
@@ -113,8 +113,8 @@ Turning projects into systems that can actually run.
 - Linux
 - VPS deployment
 - Databases
-- CI/CD
-- Monitoring & logging
+- Logging
+- Monitoring
 
 </td>
 </tr>
@@ -122,23 +122,64 @@ Turning projects into systems that can actually run.
 
 ---
 
-## 🧩 Selected Work
+## 🧩 Selected Projects
 
-<div align="center">
+<table>
+<tr>
+<td width="50%">
 
-| Project | What it does |
-|:---:|:---|
-| ⚡ **Vanilla-Core** | Core PaperMC infrastructure for Minecraft servers |
-| 🤖 **Blaze SMP Manager** | Discord-based SMP management and automation |
-| 🏗️ **Apex Building Bot** | Automation tooling for Minecraft building workflows |
-| 🎨 **Minecraft Skin Gallery** | Interactive Minecraft skin browsing application |
-| 🔧 **Private SMP Systems** | Custom plugins and infrastructure for Minecraft communities |
+### ⚡ Vanilla-Core
 
-</div>
+A core PaperMC plugin focused on reusable Minecraft server infrastructure and systems.
 
-<br>
+</td>
+<td width="50%">
 
-> **Most of my Minecraft and Discord work is built around solving specific problems rather than making generic templates.**
+### 🤖 Blaze SMP Manager
+
+Discord-based management and automation tooling for Minecraft communities.
+
+</td>
+</tr>
+
+<tr>
+<td width="50%">
+
+### 🏗️ Apex Building Bot
+
+Automation tooling designed around Minecraft building workflows.
+
+</td>
+<td width="50%">
+
+### 🎨 Minecraft Skin Gallery
+
+An interactive web application for browsing and viewing Minecraft skins.
+
+</td>
+</tr>
+</table>
+
+> **Most of my projects are built around solving real problems rather than creating generic templates.**
+
+---
+
+## 🎯 Current Focus
+
+```text
+┌──────────────────────────────────────────────────────────────┐
+│                                                              │
+│  CURRENTLY BUILDING                                          │
+│                                                              │
+│  ⛏  Minecraft infrastructure                                │
+│  🤖 Discord automation & management                          │
+│  🌐 Full-stack applications                                  │
+│  ⚙  Developer tooling                                        │
+│                                                              │
+│  Goal: Build systems that are useful, scalable and polished. │
+│                                                              │
+└──────────────────────────────────────────────────────────────┘
+```
 
 ---
 
@@ -147,53 +188,53 @@ Turning projects into systems that can actually run.
 ### Languages
 
 <p>
-<img src="https://skillicons.dev/icons?i=java,ts,js,python,html,css" />
+<img src="https://skillicons.dev/icons?i=java,ts,js,python,html,css"/>
 </p>
 
 ### Frameworks & Libraries
 
 <p>
-<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,tailwind" />
+<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,tailwind"/>
 </p>
 
 ### Minecraft
 
 <p>
-<img src="https://skillicons.dev/icons?i=java,gradle,maven" />
+<img src="https://skillicons.dev/icons?i=java,gradle,maven"/>
 </p>
 
-**PaperMC · Spigot · Fabric · Bukkit APIs · Minecraft server infrastructure**
+`PaperMC` · `Spigot` · `Fabric` · `Bukkit APIs` · `Minecraft Server Infrastructure`
 
 ### Databases
 
 <p>
-<img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,mongodb" />
+<img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,mongodb"/>
 </p>
 
 ### Tools & Infrastructure
 
 <p>
-<img src="https://skillicons.dev/icons?i=git,docker,linux,vscode,idea" />
+<img src="https://skillicons.dev/icons?i=git,docker,linux,vscode,idea"/>
 </p>
-
----
 
 ---
 
 ## 🧠 Development Philosophy
 
+<div align="center">
+
 ```text
 Build → Test → Break → Fix → Improve → Ship
 ```
 
-I prefer **practical engineering over unnecessary complexity**.
+</div>
 
-That means:
+I prefer **practical engineering over unnecessary complexity**.
 
 - 🧩 Modular systems
 - ⚡ Performance where it matters
 - 🛡️ Defensive error handling
-- 📋 Heavy logging when systems need it
+- 📋 Detailed logging
 - 🔄 Automation over repetitive work
 - 🎨 Clean interfaces
 - 📦 Maintainable code
@@ -201,7 +242,7 @@ That means:
 
 ---
 
-## 📊 GitHub
+## 📊 GitHub Statistics
 
 <div align="center">
 
@@ -217,7 +258,7 @@ That means:
 
 ---
 
-## 🏆 Achievements
+## 🏆 GitHub Achievements
 
 <div align="center">
 
@@ -252,7 +293,7 @@ That means:
 
 ---
 
-## 🌐 Find Me
+## 🌐 Connect
 
 <div align="center">
 
@@ -278,7 +319,7 @@ That means:
 
 <div align="center">
 
-### `⚡ Building tools that make Minecraft communities better.`
+### ⚡ `Building tools that make Minecraft communities better.`
 
 <br>
 
