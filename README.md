@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/banner.svg" width="100%" alt="Veekshith R. — custom plugins, Discord bots and web apps built to stay up." />
+  <img src="https://raw.githubusercontent.com/Veek-js/Veek-js/main/banner.svg" width="100%" alt="Veekshith R. — custom plugins, Discord bots and web apps built to stay up." />
 </div>
 
 <p align="center">
